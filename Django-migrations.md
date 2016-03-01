@@ -20,5 +20,5 @@ python manage.py migrate
 После того, как запушили изменения в `dev` ветку и приложение раскатилось в Хероку, надо смигрировать базу в Хероку:
 
 ```sh
-heroku run python manage.py migarte --app APP_NAME_ON_HEROKU
+heroku run python manage.py migrate --app APP_NAME_ON_HEROKU
 ```
